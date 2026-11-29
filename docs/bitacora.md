@@ -196,3 +196,8 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - 2026-11-26: se quita Rionegro de la página (portada, franja de zonas,
   descripción para Google y "Rapidez y disponibilidad"): queda "Medellín y el
   Valle de Aburrá". Autorizado por Arlen.
+- 2026-11-29: chats ordenados: "1 · GERENTE GENERAL" (coordina todo),
+  "2 · ARPA Suite" (estaba archivado por error, recuperado) y "3 · PC".
+  Arlen decide: el chat 1 coordina; la autonomía del 26-oct sigue; siempre
+  recomendar la mejor opción; trato de usted también en redes y reels. Se
+  anota que en el PC hay n8n y avisos al celular (detalle en Drive).
