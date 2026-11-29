@@ -90,10 +90,11 @@ Todo cambio a la página debe servir a una de las dos.
 - **Solo 3 chats fijos** (nombres del 29-nov-2026): "1 · GERENTE GENERAL"
   (aquí, decide y coordina), "2 · ARPA Suite" y "3 · PC (manos en el
   computador)", que ejecuta lo del PC y no decide. No abrir chats nuevos.
-- **Herramientas en el PC** (27/28-nov-2026): n8n (seguimiento de
-  cotizaciones, vigilante de las webs), avisos al celular, Gemini y
-  Antigravity. Solo funcionan con el PC prendido, sin suspender. Detalle en
-  el Cuaderno común (Drive), no aquí.
+- **Plan B sin PC** (Arlen, 29-nov-2026): lo diario corre en la nube. El
+  seguimiento de cotizaciones (2 y 7 días) es una tarea programada de Claude
+  a las 7:10 a. m. en el chat 1; UptimeRobot vigila las dos páginas. El PC
+  (n8n, Gemini, Antigravity) queda para videos, Chrome y extras, y solo
+  funciona prendido y sin suspender. Detalle en el Cuaderno común (Drive).
 - **Solo esos 3 chats, siempre** (Arlen, 10-nov-2026): ni un cuarto ni
   chats con fecha en el nombre; lo del PC va en el chat 3. Nunca dos
   activos para lo mismo (p. ej. dos "08-nov: Gerente general"). Claude no

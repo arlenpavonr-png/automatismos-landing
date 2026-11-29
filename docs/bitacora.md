@@ -201,3 +201,5 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
   Arlen decide: el chat 1 coordina; la autonomía del 26-oct sigue; siempre
   recomendar la mejor opción; trato de usted también en redes y reels. Se
   anota que en el PC hay n8n y avisos al celular (detalle en Drive).
+- 2026-11-29: plan B sin PC: seguimiento de cotizaciones en la nube (7:10 a. m.)
+  y UptimeRobot vigilando las dos páginas (las dos en "Up").
