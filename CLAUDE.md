@@ -75,10 +75,13 @@ Todo cambio a la página debe servir a una de las dos.
 
 ## Organización
 
-- Claude es el **GERENTE GENERAL** (18-oct-2026; nombre fijo desde el
-  29-nov-2026, chat 1): coordina todo, también lo que hacen el chat 2, el
-  chat 3 (PC), Gemini y los agentes de ads, redes, ventas y editor-reels;
-  revisa lo que entregan y le da a Arlen un solo informe. Los agentes no
+- **El GERENTE GENERAL es el PC** (Claude Code en el computador de Arlen;
+  Arlen, 30-nov-2026, reemplaza lo del 29-nov): coordina todo, también lo
+  que hacen los chats de claude.ai (el "1 · GERENTE GENERAL", el del
+  celular y "2 · ARPA Suite"), Gemini y los agentes de ads, redes, ventas y
+  editor-reels; revisa lo que entregan y le da a Arlen un solo informe. Los
+  otros chats anotan en el Cuaderno común (Drive) todo lo que hacen o
+  deciden; si no están de acuerdo, manda el PC. Los agentes no
   tienen acceso a Google Ads, redes ni WhatsApp: entregan todo listo para
   copiar y pegar.
 - **Modelos (2-nov-2026):** los agentes trabajan en Sonnet; para tareas
@@ -87,9 +90,10 @@ Todo cambio a la página debe servir a una de las dos.
 - **Claude en Chrome (2-nov-2026, a prueba):** en el PC de Arlen, como parte
   del chat 3. Puede mirar todo (Google Ads, Meta, Tuya) pero **no cambia nada
   sin el sí de Arlen**; toda decisión es con él. No usarlo en bancos.
-- **Solo 3 chats fijos** (nombres del 29-nov-2026): "1 · GERENTE GENERAL"
-  (aquí, decide y coordina), "2 · ARPA Suite" y "3 · PC (manos en el
-  computador)", que ejecuta lo del PC y no decide. No abrir chats nuevos.
+- **Chats fijos** (nombres del 29-nov-2026; mando corregido el 30-nov):
+  el PC decide y coordina; "1 · GERENTE GENERAL" (claude.ai, sirve cuando el
+  PC está apagado) y "2 · ARPA Suite" le reportan al PC por el Cuaderno
+  común. No abrir chats nuevos.
 - **Plan B sin PC** (Arlen, 29-nov-2026): lo diario corre en la nube. El
   seguimiento de cotizaciones (2 y 7 días) es una tarea programada de Claude
   a las 7:10 a. m. en el chat 1; UptimeRobot vigila las dos páginas. El PC
