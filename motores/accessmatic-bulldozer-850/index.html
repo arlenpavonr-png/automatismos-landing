@@ -143,6 +143,31 @@ a.serv-item:active,a.serv-item:hover{border-color:var(--verde)}
 .links-zona a{font-size:13px;color:var(--blanco);text-decoration:none;border:1px solid var(--borde);border-radius:20px;padding:6px 12px}
 .links-zona a:hover{border-color:var(--amarillo)}
 .nav-logo a{color:inherit;text-decoration:none}
+.gal{position:relative;margin:0 0 1rem}
+.gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:14px;background:#fff}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-slide{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#f1f1f1}
+.gal-slide img{width:100%;height:100%;object-fit:cover}
+.gal-slide.ofi{flex-direction:column;gap:8px;color:#555;font-size:13px;text-align:center;padding:1rem}
+.gal-slide.ofi b{font-size:15px;color:#222}
+.gal-tag{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:4px 8px;border-radius:6px}
+.gal-dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.gal-dots span{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}
+.gal-dots span.on{background:var(--amarillo)}
+.gal-thumbs{display:flex;gap:8px;margin-top:8px}
+.gal-thumbs button{flex:1;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;background:#222;aspect-ratio:4/3;cursor:pointer}
+.gal-thumbs button.on{border-color:var(--amarillo)}
+.gal-thumbs img{width:100%;height:100%;object-fit:cover}
+.ficha{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 1.25rem}
+.ficha div{background:var(--card);border:1px solid var(--borde);border-radius:10px;padding:.7rem}
+.ficha small{display:block;font-size:11px;color:var(--gris)}
+.ficha b{font-size:14px}
+.trae{list-style:none;margin:0 0 1.25rem}
+.trae li{font-size:14px;padding:.45rem 0;border-bottom:1px solid var(--borde)}
+.trae li::before{content:'✓ ';color:var(--verde);font-weight:700}
+@media (min-width:900px){.gal{max-width:560px}.gal-thumbs button{max-width:120px;flex:0 0 120px}}
+.btn-prod{display:block;text-align:center;background:var(--verde);color:#fff;text-decoration:none;border-radius:12px;padding:1rem;font-size:16px;font-weight:700;margin:0 0 1.5rem}
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué precio tiene el equipo?", "acceptedAnswer": {"@type": "Answer", "text": "El kit cuesta $1.459.900."}}, {"@type": "Question", "name": "¿Incluye instalación?", "acceptedAnswer": {"@type": "Answer", "text": "No. La instalación no está incluida en el precio y se cotiza aparte según su puerta."}}, {"@type": "Question", "name": "¿Cómo se compra?", "acceptedAnswer": {"@type": "Answer", "text": "Escriba a nuestro WhatsApp con fotos y medidas; le damos un precio tentativo y coordinamos la visita técnica."}}, {"@type": "Question", "name": "¿Qué garantía tiene?", "acceptedAnswer": {"@type": "Answer", "text": "2 años de garantía en el equipo y 1 año en la instalación."}}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -166,7 +191,33 @@ a.serv-item:active,a.serv-item:hover{border-color:var(--verde)}
 <div class="migas"><a href="/">Inicio</a> › Accessmatic Bulldozer 850</div>
 <section class="section">
 <h1>Kit Motor Corredizo Accessmatic Bulldozer 850 (hasta 850 kg)</h1>
+<div class="gal">
+  <div class="gal-track" id="galTrack">
+    <div class="gal-slide" style="background:#fff"><img src="/img/bulldozer-850-oficial.webp" alt="Motor Accessmatic Bulldozer 850, foto oficial" width="900" height="675" style="object-fit:contain"></div>
+    <div class="gal-slide" style="position:relative"><span class="gal-tag">Instalado por Automatismos ARPA</span><img src="/img/bulldozer-850-instalado-lado.webp" alt="Motor Accessmatic Bulldozer 850 instalado por Automatismos ARPA en un portón corredizo de madera" width="900" height="666"></div>
+    <div class="gal-slide" style="position:relative"><span class="gal-tag">Instalado por Automatismos ARPA</span><img src="/img/accessmatic-corredizo-instalado.webp" alt="Bulldozer 850 instalado de frente con su cremallera" width="480" height="360" loading="lazy"></div>
+  </div>
+  <div class="gal-dots" id="galDots"><span class="on"></span><span></span><span></span></div>
+  <div class="gal-thumbs" id="galThumbs">
+    <button class="on" aria-label="Foto 1" style="background:#fff"><img src="/img/bulldozer-850-oficial.webp" alt="" style="object-fit:contain"></button>
+    <button aria-label="Foto 2"><img src="/img/bulldozer-850-instalado-lado.webp" alt=""></button>
+    <button aria-label="Foto 3"><img src="/img/accessmatic-corredizo-instalado.webp" alt=""></button>
+  </div>
+</div>
 <div class="precio-box"><div class="v">$1.459.900</div><div class="n">Precio del equipo. La instalación se cotiza aparte.</div></div>
+<div class="ficha">
+  <div><small>Tipo de puerta</small><b>Corrediza</b></div>
+  <div><small>Peso máximo</small><b>Hasta 850 kg</b></div>
+  <div><small>Uso</small><b>Casa</b></div>
+  <div><small>Garantía</small><b>2 años equipo</b></div>
+</div>
+<div class="sec-label">Qué trae el kit</div>
+<ul class="trae">
+  <li>Motor Accessmatic Bulldozer 850 con engranajes metálicos</li>
+  <li>4 m de cremallera</li>
+  <li>2 controles remotos</li>
+</ul>
+<a class="btn-prod" href="https://wa.me/573005683914?text=Hola%20Arlen%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20cotizar%3A%20Accessmatic%20Bulldozer%20850" target="_blank" rel="noopener">Cotizar este motor por WhatsApp</a>
 <p class="txt">Para casas con portones más pesados, el Kit Accessmatic Bulldozer 850, con engranajes metálicos, mueve puertas corredizas de hasta 850 kg.</p>
 <p class="txt">El precio del equipo es $1.459.900. La instalación no está incluida en este valor y se cotiza aparte según las condiciones de su puerta. Trabajamos con equipos originales de BFT, NAS, Accessmatic y Elite, con garantía.</p>
 <p class="txt">Para empezar, mándenos fotos y medidas de su puerta al WhatsApp. Le damos un precio tentativo y agendamos una visita técnica para el valor definitivo. El montaje queda listo normalmente en un día. Con más de 10 años de experiencia, le damos 2 años de garantía en el equipo y 1 año en la instalación.</p>
@@ -232,6 +283,12 @@ a.serv-item:active,a.serv-item:hover{border-color:var(--verde)}
     } catch (e) {}
   });
 })();
+</script>
+<script>
+(function(){var t=document.getElementById('galTrack');if(!t)return;var d=document.querySelectorAll('#galDots span'),b=document.querySelectorAll('#galThumbs button');
+function mark(i){d.forEach(function(x,j){x.classList.toggle('on',j===i)});b.forEach(function(x,j){x.classList.toggle('on',j===i)})}
+t.addEventListener('scroll',function(){mark(Math.round(t.scrollLeft/t.clientWidth))});
+b.forEach(function(x,i){x.addEventListener('click',function(){t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})})});})();
 </script>
 </body>
 </html>

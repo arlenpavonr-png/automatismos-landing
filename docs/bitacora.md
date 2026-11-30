@@ -206,3 +206,6 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - 2026-11-30: para evitar confusiones entre chats: bloque fijo "QUIÉN ES QUIÉN"
   arriba del Cuaderno común; manda el chat 1 · GERENTE GENERAL. El encabezado
   viejo del Cuaderno ("manda el PC") se corrigió.
+- 2026-11-30: página del Bulldozer 850 con galería tipo tienda (foto oficial +
+  2 fotos reales instaladas), ficha rápida, qué trae el kit y botón de WhatsApp
+  con el producto. Aprobado por Arlen. Modelo para los 10 productos bandera.
