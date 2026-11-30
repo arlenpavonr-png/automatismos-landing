@@ -95,6 +95,10 @@ Todo cambio a la página debe servir a una de las dos.
   a las 7:10 a. m. en el chat 1; UptimeRobot vigila las dos páginas. El PC
   (n8n, Gemini, Antigravity) queda para videos, Chrome y extras, y solo
   funciona prendido y sin suspender. Detalle en el Cuaderno común (Drive).
+- **Quién es quién, sin confusiones** (Arlen, 30-nov-2026): el bloque
+  "⭐ QUIÉN ES QUIÉN" arriba del Cuaderno común y este archivo mandan. Si la
+  memoria propia de un chat (p. ej. la del PC) dice otra cosa, se corrige esa
+  memoria. Ningún chat le pregunta a Arlen quién manda.
 - **Solo esos 3 chats, siempre** (Arlen, 10-nov-2026): ni un cuarto ni
   chats con fecha en el nombre; lo del PC va en el chat 3. Nunca dos
   activos para lo mismo (p. ej. dos "08-nov: Gerente general"). Claude no

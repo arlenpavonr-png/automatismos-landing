@@ -203,3 +203,6 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
   anota que en el PC hay n8n y avisos al celular (detalle en Drive).
 - 2026-11-29: plan B sin PC: seguimiento de cotizaciones en la nube (7:10 a. m.)
   y UptimeRobot vigilando las dos páginas (las dos en "Up").
+- 2026-11-30: para evitar confusiones entre chats: bloque fijo "QUIÉN ES QUIÉN"
+  arriba del Cuaderno común; manda el chat 1 · GERENTE GENERAL. El encabezado
+  viejo del Cuaderno ("manda el PC") se corrigió.
