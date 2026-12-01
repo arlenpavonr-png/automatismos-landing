@@ -214,3 +214,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **1-dic-2026 · Página nueva Accessmatic Raptor 1200** (1 HP, garaje) a $1.399.900, precio aprobado por Arlen. Garantía 2 años equipo (regla general, aunque la lista del fabricante diga 3). Enlazada desde el Shark 1000 y en el sitemap.
 
 - **1-dic-2026 · IVA es interno.** Arlen: no mencionar el IVA en material para clientes (página, anuncios, guiones, catálogo). Regla ajustada en CLAUDE.md. Catálogo nuevo de 10 productos bandera en borrador (sin IVA, 2 años de garantía, web .com.co, WhatsApp).
+- **1-dic-2026 · Raptor 1200 retirado de la página.** Arlen: los motores de 1200 no tienen existencia en Colombia; mañana confirma. La página se quitó (fotos quedan en img/); se vuelve a montar desde el commit anterior si hay existencia. Catálogo: precios BFT A2000 $5.522.900, NAS Forza 800 $1.253.900, NAS Power 1200 $893.000 confirmados; los 1200 fuera hasta confirmar.
