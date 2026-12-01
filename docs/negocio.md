@@ -124,6 +124,16 @@ la bitácora privada de Drive.
 - **Redondeo:** el precio de lista se respeta exacto ($1.199.900, no
   $1.200.000). Solo se redondea a miles un precio calculado por Arlen.
 
+## Pago a cuotas (decisión del 1-dic-2026)
+
+- Primero Wompi de Bancolombia: el cliente paga con su tarjeta de crédito a
+  cuotas. Con solo Wompi se dice "pague con tarjeta de crédito a cuotas".
+- "Llévelo a crédito (sujeto a aprobación)" se publica solo cuando Addi o
+  Crédito Somos de EPM estén funcionando. Nunca se nombra a Addi en página,
+  anuncios ni redes.
+- No se cobra recargo por pagar con tarjeta sin el visto bueno del contador.
+- Condiciones y tarifas: en el Cuaderno común y en Drive, no aquí.
+
 ## Repositorios relacionados (todos de arlenpavonr-png)
 
 - `automatismos-landing` → esta página.
