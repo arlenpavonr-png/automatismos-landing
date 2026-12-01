@@ -211,3 +211,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
   con el producto. Aprobado por Arlen. Modelo para los 10 productos bandera.
 
 - **1-dic-2026 · Galerías de producto.** Bulldozer 850: fotos oficiales del fabricante (de frente, kit y piñón) más la instalada; se quitó la de la base partida. Shark 1000: galería con foto oficial y 2 de detalle. Sin cambios de precio ni promesas. Raptor 1200 (página nueva, $1.399.900) queda en espera del visto bueno de Arlen.
+- **1-dic-2026 · Página nueva Accessmatic Raptor 1200** (1 HP, garaje) a $1.399.900, precio aprobado por Arlen. Garantía 2 años equipo (regla general, aunque la lista del fabricante diga 3). Enlazada desde el Shark 1000 y en el sitemap.
