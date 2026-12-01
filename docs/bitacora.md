@@ -215,3 +215,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 
 - **1-dic-2026 · IVA es interno.** Arlen: no mencionar el IVA en material para clientes (página, anuncios, guiones, catálogo). Regla ajustada en CLAUDE.md. Catálogo nuevo de 10 productos bandera en borrador (sin IVA, 2 años de garantía, web .com.co, WhatsApp).
 - **1-dic-2026 · Raptor 1200 retirado de la página.** Arlen: los motores de 1200 no tienen existencia en Colombia; mañana confirma. La página se quitó (fotos quedan en img/); se vuelve a montar desde el commit anterior si hay existencia. Catálogo: precios BFT A2000 $5.522.900, NAS Forza 800 $1.253.900, NAS Power 1200 $893.000 confirmados; los 1200 fuera hasta confirmar.
+- **1-dic-2026 · Raptor 1200 vuelve a la página.** Arlen: el Raptor 1200 (Accessmatic) sí tiene existencia; el que no hay es el NAS Power 1200 (queda fuera de página y catálogo).
