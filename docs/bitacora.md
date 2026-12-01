@@ -209,3 +209,5 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - 2026-11-30: página del Bulldozer 850 con galería tipo tienda (foto oficial +
   2 fotos reales instaladas), ficha rápida, qué trae el kit y botón de WhatsApp
   con el producto. Aprobado por Arlen. Modelo para los 10 productos bandera.
+
+- **1-dic-2026 · Galerías de producto.** Bulldozer 850: fotos oficiales del fabricante (de frente, kit y piñón) más la instalada; se quitó la de la base partida. Shark 1000: galería con foto oficial y 2 de detalle. Sin cambios de precio ni promesas. Raptor 1200 (página nueva, $1.399.900) queda en espera del visto bueno de Arlen.
