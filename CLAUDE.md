@@ -131,7 +131,8 @@ Todo cambio a la página debe servir a una de las dos.
 | Kit BFT Phobos BT A25 batiente 2 hojas (hasta 400 kg) | $3.278.900 |
 | Techo corredizo, cortina lateral, puerta de vidrio | Según medidas |
 
-Nunca escribir "sin IVA" ni "+ IVA" en página, anuncios ni guiones.
+Nunca mencionar el IVA (ni "sin IVA", ni "+ IVA", ni "IVA incluido") en página,
+anuncios, guiones ni catálogo: es interno (Arlen, 1-dic-2026).
 
 Instalación en Medellín (aparte del equipo): corrediza $500.000; levadiza o
 seccional $400.000; batiente, barrera y techo $650.000; vidrio $750.000; el
