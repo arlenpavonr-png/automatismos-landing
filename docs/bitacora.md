@@ -221,3 +221,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **1-dic-2026 · Cobro en cuotas.** Aprobado por Arlen: Wompi ya; Addi solo con 7 % o menos por escrito (plazo 15-dic); Somos EPM en paralelo sin depender de él para enero. Regla de texto en docs/negocio.md. Recordatorios 3, 10 y 15-dic.
 - **3-dic-2026 · Hora de Colombia.** El chat 1 dijo "viernes" cuando en Colombia era jueves 7:30 p. m. (el reloj está en UTC). Regla nueva en CLAUDE.md: siempre hora de Colombia (UTC-5).
 - **4-dic-2026 · Nombres de chats.** Arlen pidió nombres que no confundan: "2 · APP ARPA Suite" y "3 · MANOS EN EL PC" (reemplazan "Gerente ARPA Suite" y "Gerente ARPA"). Cambiado en el sistema, CLAUDE.md y el Cuaderno.
+- **4-dic-2026 · Nombres confirmados por Arlen:** 1 · GERENTE GENERAL (aquí se pega todo), 2 · Gerente ARPA Suite, 3 · MANOS EN EL PC.
