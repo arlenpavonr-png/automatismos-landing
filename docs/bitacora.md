@@ -223,3 +223,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **4-dic-2026 · Nombres de chats.** Arlen pidió nombres que no confundan: "2 · APP ARPA Suite" y "3 · MANOS EN EL PC" (reemplazan "Gerente ARPA Suite" y "Gerente ARPA"). Cambiado en el sistema, CLAUDE.md y el Cuaderno.
 - **4-dic-2026 · Nombres confirmados por Arlen:** 1 · GERENTE GENERAL (aquí se pega todo), 2 · Gerente ARPA Suite, 3 · MANOS EN EL PC.
 - **4-dic-2026 · Nombrar los chats por su nombre**, no por el número (Arlen).
+- **4-dic-2026 · Conversión de WhatsApp en todas las páginas** (sí de Arlen). El informe de MANOS EN EL PC mostró que en /motores/ y /zonas/ el toque a WhatsApp no avisaba a Google Ads. Se copió el script de conversión del inicio a 31 páginas (probado). Sin cambios visibles. Las conversiones suben algo desde hoy por medir mejor, no por más clientes.
