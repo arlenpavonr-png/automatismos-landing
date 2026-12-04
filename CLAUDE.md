@@ -41,6 +41,10 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
 - **Arlen pega cualquier cosa sin explicar:** primero decir a qué negocio y
   área corresponde (Automatismos: página, Ads, redes, ventas o piloto; ARPA
   Suite; ARPA Technology; o dato privado para Drive) y esperar su visto bueno.
+- **Lo que Arlen pega de los otros chats** (Gerente ARPA Suite, MANOS EN EL
+  PC) es para que el gerente esté enterado y le diga qué hacer: no explicarle
+  de qué chat viene; ir directo a revisar y decirle el siguiente paso
+  (Arlen, 4-dic-2026).
 
 ## Mapa
 
