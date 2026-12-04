@@ -24,6 +24,10 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
 - **Todo lo que Arlen deba copiar va en un solo bloque de código** (con
   botón de copiar), nunca en texto suelto para seleccionar a mano (Arlen,
   4-dic-2026).
+- **Ahorrar el plan de Claude** (Arlen, 4-dic-2026): el 25 % se gastó en un
+  día. Lo que no necesita código, Drive, agenda ni decisión va a Gemini
+  (investigar, redactar, comparar precios, ideas). Respuestas cortas; no
+  leer el Cuaderno completo si basta un pedazo; pocas pruebas y capturas.
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo

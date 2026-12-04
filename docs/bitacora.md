@@ -226,3 +226,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **4-dic-2026 · Conversión de WhatsApp en todas las páginas** (sí de Arlen). El informe de MANOS EN EL PC mostró que en /motores/ y /zonas/ el toque a WhatsApp no avisaba a Google Ads. Se copió el script de conversión del inicio a 31 páginas (probado). Sin cambios visibles. Las conversiones suben algo desde hoy por medir mejor, no por más clientes.
 - **4-dic-2026 · Textos para copiar:** siempre en un bloque de código con botón de copiar (Arlen).
 - **4-dic-2026 · Mensajes de otros chats:** Arlen los pega para que el gerente esté enterado de cada paso; responder directo con qué hacer, sin explicarle de dónde vienen.
+- **4-dic-2026 · Ahorro del plan de Claude:** 25 % gastado en un día. Lo que no necesite código/Drive/agenda/decisión va a Gemini; respuestas cortas.
