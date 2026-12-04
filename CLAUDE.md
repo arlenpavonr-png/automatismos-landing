@@ -94,9 +94,9 @@ Todo cambio a la página debe servir a una de las dos.
 - **Solo 3 chats fijos** (nombres del 29-nov-2026): "1 · GERENTE GENERAL"
   (aquí, decide y coordina), "2 · ARPA Suite" y "3 · PC (manos en el
   computador)", que ejecuta lo del PC y no decide. No abrir chats nuevos.
-  En el PC de Arlen el chat 2 se llama "Gerente ARPA Suite" y el chat 3
-  "Gerente ARPA" (Arlen, 1-dic-2026: así los distingue); no cambiarles el
-  nombre. Aunque digan "Gerente", solo decide el chat 1.
+  Nombres en uso desde el 4-dic-2026 (Arlen pidió nombres que no confundan):
+  "2 · APP ARPA Suite" y "3 · MANOS EN EL PC". Los viejos "Gerente ARPA
+  Suite" y "Gerente ARPA" ya no se usan. Solo decide el chat 1.
 - **Plan B sin PC** (Arlen, 29-nov-2026): lo diario corre en la nube. El
   seguimiento de cotizaciones (2 y 7 días) es una tarea programada de Claude
   a las 7:10 a. m. en el chat 1; UptimeRobot vigila las dos páginas. El PC
