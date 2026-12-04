@@ -98,6 +98,8 @@ Todo cambio a la página debe servir a una de las dos.
   GENERAL" (aquí Arlen pega todo y Claude organiza), "2 · Gerente ARPA
   Suite" (la app) y "3 · MANOS EN EL PC". "Gerente ARPA" ya no se usa.
   Solo decide el chat 1.
+  Al hablarle a Arlen, nombrar siempre el chat por su nombre ("MANOS EN EL
+  PC", "Gerente ARPA Suite"), no por el número (Arlen, 4-dic-2026).
 - **Plan B sin PC** (Arlen, 29-nov-2026): lo diario corre en la nube. El
   seguimiento de cotizaciones (2 y 7 días) es una tarea programada de Claude
   a las 7:10 a. m. en el chat 1; UptimeRobot vigila las dos páginas. El PC
