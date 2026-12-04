@@ -153,6 +153,28 @@ a.serv-item:active,a.serv-item:hover{border-color:var(--verde)}
   gtag('js', new Date());
   gtag('config', 'AW-695987136');
 </script>
+<script>
+  // Conversión de Google Ads al tocar cualquier botón de WhatsApp.
+  // transport_type 'beacon' = el aviso a Google sale aunque el celular abra WhatsApp de inmediato.
+  // Si algún enlace abre en la misma pestaña, se espera a que Google confirme (máx. 0,8 s) antes de salir.
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href*="wa.me"], a[href^="tel:"]');
+    if (!link || typeof gtag !== 'function') return;
+    var url = link.href;
+    var misma = link.target !== '_blank' && link.href.indexOf('tel:') !== 0;
+    var salio = false;
+    function abrir() { if (salio) return; salio = true; if (misma) window.location.href = url; }
+    if (misma) e.preventDefault();
+    gtag('event', 'conversion', {
+      'send_to': 'AW-695987136/ovsSCKLgs4AdEMDX78sC',
+      'value': 1.0,
+      'currency': 'COP',
+      'transport_type': 'beacon',
+      'event_callback': abrir
+    });
+    if (misma) setTimeout(abrir, 800);
+  });
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icono-32.png"><link rel="icon" type="image/png" sizes="512x512" href="/img/icono-512.png"><link rel="apple-touch-icon" href="/img/icono-180.png">
 </head>
 <body>

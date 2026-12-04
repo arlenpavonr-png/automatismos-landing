@@ -9,7 +9,8 @@ paso para publicar está en la skill `publicar-pagina`.
 - **Objetivo:** que el visitante escriba por WhatsApp. Cada botón abre
   WhatsApp con un mensaje ya escrito según el producto o la sección.
 - **Google Ads:** etiqueta `AW-695987136`. Cada toque en WhatsApp o en
-  "llamar" cuenta como conversión (`AW-695987136/ovsSCKLgs4AdEMDX78sC`). No
+  "llamar" cuenta como conversión (`AW-695987136/ovsSCKLgs4AdEMDX78sC`) en
+  todas las páginas con etiqueta (inicio, /motores/ y /zonas/; 4-dic-2026). No
   romper ese script: el hook `.claude/hooks/proteger-ads.sh` bloquea el commit
   si falta.
 - **Medición por campaña:** los anuncios nacionales llevan a
