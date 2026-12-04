@@ -21,6 +21,9 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   Claude está en UTC, 5 horas adelante. Antes de decir "hoy", "mañana" o el
   día de la semana, restar 5 horas. Los créditos de Claude se reinician los
   jueves a las 10 p. m. hora de Colombia.
+- **Todo lo que Arlen deba copiar va en un solo bloque de código** (con
+  botón de copiar), nunca en texto suelto para seleccionar a mano (Arlen,
+  4-dic-2026).
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo
