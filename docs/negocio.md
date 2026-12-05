@@ -43,6 +43,10 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
 
 ## Cómo se trabaja
 
+- **Emergencias** (Arlen, 5-dic-2026): no se atienden emergencias. A los
+  clientes propios (equipos instalados por nosotros) se les da preferencia
+  en horario laboral; nada de servicios nocturnos ni en festivos.
+
 - **Sin bodega propia:** el proveedor principal de Accessmatic (nombre en
   Drive) despacha de inmediato a donde Arlen diga, o el cliente recoge allá.
   El cliente paga a nombre de Arlen; el proveedor verifica, Arlen confirma y
