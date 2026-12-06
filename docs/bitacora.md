@@ -230,3 +230,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **5-dic-2026 · Emergencias:** no se atienden. Clientes propios: preferencia en horario laboral; nada nocturno ni festivo (Arlen). En docs/negocio.md y en el robot.
 - **6-dic-2026 · Visita técnica solo en Medellín;** fuera se cotiza con fotos y medidas (Arlen). Se quita la visita de $120.000.
 - **6-dic-2026 · Reparación:** se revisan las marcas que vendemos, no otras; mantenimiento solo a clientes propios (Arlen).
+- **6-dic-2026 · Corrección:** solo se revisan motores instalados por nosotros (Arlen).
