@@ -43,6 +43,11 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
 
 ## Cómo se trabaja
 
+- **Reparación y mantenimiento** (Arlen, 6-dic-2026): se revisan y reparan
+  los motores de las marcas que vendemos (BFT, Accessmatic, NAS, Elite); no
+  se reparan otras marcas. El mantenimiento preventivo es solo para clientes
+  con equipo instalado por nosotros (aparte, los mantenimientos como
+  subcontratista ya acordados).
 - **Emergencias** (Arlen, 5-dic-2026): no se atienden emergencias. A los
   clientes propios (equipos instalados por nosotros) se les da preferencia
   en horario laboral; nada de servicios nocturnos ni en festivos.
