@@ -228,3 +228,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **4-dic-2026 · Mensajes de otros chats:** Arlen los pega para que el gerente esté enterado de cada paso; responder directo con qué hacer, sin explicarle de dónde vienen.
 - **4-dic-2026 · Ahorro del plan de Claude:** 25 % gastado en un día. Lo que no necesite código/Drive/agenda/decisión va a Gemini; respuestas cortas.
 - **5-dic-2026 · Emergencias:** no se atienden. Clientes propios: preferencia en horario laboral; nada nocturno ni festivo (Arlen). En docs/negocio.md y en el robot.
+- **6-dic-2026 · Visita técnica solo en Medellín;** fuera se cotiza con fotos y medidas (Arlen). Se quita la visita de $120.000.

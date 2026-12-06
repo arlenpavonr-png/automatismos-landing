@@ -57,8 +57,9 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
 - **Proceso de venta:** el cliente escribe por WhatsApp con fotos y medidas →
   precio tentativo → visita técnica (precio final) → instalación (normalmente
   un día) → garantía por escrito.
-- **Visita técnica:** Medellín $80.000 con IVA; fuera de la zona $120.000.
-  Pago anticipado; se descuenta si el cliente toma la instalación.
+- **Visita técnica:** solo en Medellín, $80.000 con IVA. Pago anticipado; se
+  descuenta si el cliente toma la instalación. Fuera de Medellín no se hace
+  visita: se cotiza con fotos y medidas (Arlen, 6-dic-2026).
 - **Pagos de instalación:** 50 % al iniciar y 50 % al terminar, por
   Bancolombia, Nequi o efectivo.
 - **Ventas con envío:** pago del 100 % antes de despachar, solo por
