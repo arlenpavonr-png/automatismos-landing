@@ -28,6 +28,13 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   día. Lo que no necesita código, Drive, agenda ni decisión va a Gemini
   (investigar, redactar, comparar precios, ideas). Respuestas cortas; no
   leer el Cuaderno completo si basta un pedazo; pocas pruebas y capturas.
+- **Antigravity (Gemini) en el PC de Arlen** (Arlen, 7-dic-2026): no gasta
+  créditos de Claude. Úsenlo para trabajo pesado de PC que no necesite
+  decidir: grabar recorridos de la app, videos con ffmpeg, revisar páginas,
+  tareas repetitivas. Claude le da a Arlen el bloque listo para pegar
+  (Ctrl + V en el cuadro del agente) y revisa el resultado. Solo funciona con
+  el PC prendido. Antes de gastar créditos de Claude: ¿lo puede hacer Gemini
+  o Antigravity?
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo
