@@ -34,7 +34,8 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   tareas repetitivas. Claude le da a Arlen el bloque listo para pegar
   (Ctrl + V en el cuadro del agente) y revisa el resultado. Solo funciona con
   el PC prendido. Antes de gastar créditos de Claude: ¿lo puede hacer Gemini
-  o Antigravity?
+  o Antigravity? En Antigravity usar SIEMPRE un modelo Gemini (no Claude:
+  tiene cupo aparte y se agota) y nunca "Enable Overages" (cobra).
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo
