@@ -234,3 +234,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - 2026-12-07: Arlen suma Antigravity (Gemini, en su PC) como herramienta de trabajo para no gastar créditos de Claude: grabar recorridos de la app, videos y tareas pesadas del PC. Primera tarea: video de 90 s de ARPA Suite para el rescate de México.
 - 2026-12-08: Arlen pasará cosas que ve en X para filtrar: respuesta corta Sirve / No sirve / Más adelante.
 - 2026-12-08: Regla: cada bloque para Gemini indica si va en Gemini normal o Deep Research.
+- 2026-12-08: Google Ads en pausa esta semana por decisión de Arlen (trabaja solo, sin ayudante; no puede atender llamadas). Se reactiva el viernes 11-dic o el sábado.
