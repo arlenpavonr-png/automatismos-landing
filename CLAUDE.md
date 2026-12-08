@@ -36,6 +36,9 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   el PC prendido. Antes de gastar créditos de Claude: ¿lo puede hacer Gemini
   o Antigravity? En Antigravity usar SIEMPRE un modelo Gemini (no Claude:
   tiene cupo aparte y se agota) y nunca "Enable Overages" (cobra).
+- **Lo que Arlen ve en X (u otras redes) y pega aquí** (Arlen, 8-dic-2026):
+  filtrarlo corto: "Sirve / No sirve / Más adelante", el porqué en 2-3
+  líneas y, si sirve, el siguiente paso. Sin investigar a fondo.
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo

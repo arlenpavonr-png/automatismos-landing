@@ -232,3 +232,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **6-dic-2026 · Reparación:** se revisan las marcas que vendemos, no otras; mantenimiento solo a clientes propios (Arlen).
 - **6-dic-2026 · Corrección:** solo se revisan motores instalados por nosotros (Arlen).
 - 2026-12-07: Arlen suma Antigravity (Gemini, en su PC) como herramienta de trabajo para no gastar créditos de Claude: grabar recorridos de la app, videos y tareas pesadas del PC. Primera tarea: video de 90 s de ARPA Suite para el rescate de México.
+- 2026-12-08: Arlen pasará cosas que ve en X para filtrar: respuesta corta Sirve / No sirve / Más adelante.
