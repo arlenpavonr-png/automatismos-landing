@@ -231,3 +231,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **6-dic-2026 · Visita técnica solo en Medellín;** fuera se cotiza con fotos y medidas (Arlen). Se quita la visita de $120.000.
 - **6-dic-2026 · Reparación:** se revisan las marcas que vendemos, no otras; mantenimiento solo a clientes propios (Arlen).
 - **6-dic-2026 · Corrección:** solo se revisan motores instalados por nosotros (Arlen).
+- **12-dic-2026 · Chat nuevo = sin memoria.** Arlen: el gerente debe saber todo lo ya decidido aunque cambie el chat. Regla nueva en CLAUDE.md: antes de preguntar un dato, buscarlo en todo el Cuaderno y en Drive. Lo de Gemini y Antigravity lo decide el gerente.

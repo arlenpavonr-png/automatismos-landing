@@ -28,6 +28,15 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   día. Lo que no necesita código, Drive, agenda ni decisión va a Gemini
   (investigar, redactar, comparar precios, ideas). Respuestas cortas; no
   leer el Cuaderno completo si basta un pedazo; pocas pruebas y capturas.
+- **Chat nuevo = sin memoria** (Arlen, 12-dic-2026): el gerente es el mismo
+  puesto aunque el chat cambie, así que debe saber todo lo ya decidido. Al
+  empezar: leer este archivo, `docs/` y las últimas notas del Cuaderno común.
+  **Antes de preguntarle un dato a Arlen, buscarlo por palabra clave en todo
+  el Cuaderno** (bajarlo a un archivo y buscar ahí; sirve también el ARCHIVO
+  hasta 30-nov) **y en Drive**. Preguntar solo si no aparece. Ahorrar plan no
+  es excusa para preguntar lo que ya está escrito. Lo que hacen Gemini y
+  Antigravity es trabajo del gerente: él decide y les entrega el bloque para
+  pegar; Arlen no aprueba lo interno (ver Autonomía).
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo
