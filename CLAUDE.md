@@ -75,7 +75,8 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   los lunes, canales descartados y por qué.
 - `docs/piloto-cerrajerias.md` → piloto de cerrajerías.
 - `docs/bitacora.md` → historial de cambios y decisiones.
-- `.claude/agents/` (ads, redes, ventas, editor-reels),
+- `.claude/agents/` (ads, redes, ventas, editor-reels, arpasuite-ventas,
+  arpasuite-analista),
   `.claude/skills/publicar-pagina/`, `.claude/hooks/proteger-ads.sh` (bloquea
   el commit si a `index.html` le falta la etiqueta de Ads; no desactivarlo).
 
