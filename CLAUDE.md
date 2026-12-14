@@ -28,6 +28,12 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   día. Lo que no necesita código, Drive, agenda ni decisión va a Gemini
   (investigar, redactar, comparar precios, ideas). Respuestas cortas; no
   leer el Cuaderno completo si basta un pedazo; pocas pruebas y capturas.
+- **ESTADO VIVO** (Arlen, 13-dic-2026): documento de Drive "⭐ ESTADO VIVO –
+  frentes abiertos" (id `181VE6Ug6zndXsrMvUfGQljiaILD0X5q_rTrGzjdvDTU`), una
+  línea por frente con fecha. Se lee al empezar y después de cada resumen
+  automático del chat. Antes de decir que algo "falta" o de preguntar, buscar
+  ahí, en el Cuaderno y en `docs/`, y citar la fecha. Cuando un frente cambia,
+  se actualiza su línea en el mismo momento.
 - **Chat nuevo = sin memoria** (Arlen, 12-dic-2026): el gerente es el mismo
   puesto aunque el chat cambie, así que debe saber todo lo ya decidido. Al
   empezar: leer este archivo, `docs/` y las últimas notas del Cuaderno común.
