@@ -117,14 +117,16 @@ nuevas; las ya enviadas conservan su precio.
 | Batiente | $750.000 | $850.000 |
 | Levadiza | $550.000 | Preguntar a Arlen |
 | Puerta de vidrio (cabezal) | $950.000 | Preguntar a Arlen |
-| Seccional, barrera, techo corredizo | Preguntar a Arlen (pendiente desde 25-dic) | Preguntar a Arlen |
+| Seccional | $750.000 | Preguntar a Arlen |
+| Barrera vehicular | $750.000 | Preguntar a Arlen |
+| Techo corredizo | $650.000 | Preguntar a Arlen |
 | Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen | |
 
-**Zona rural** (Arlen, 25-dic-2026): todo municipio fuera de Medellín, incluidos
-los del Valle de Aburrá (Envigado, Bello, Itagüí, etc.) y el Oriente
-(Rionegro, La Ceja, El Retiro). Pendiente: si los corregimientos de Medellín
-(San Cristóbal, Santa Elena…) van como Medellín o como rural, y si Don Matías
-($700.000 del 21-nov) pasa a $750.000.
+**Zona rural** (Arlen, 25-dic-2026): todo lo que no sea el casco urbano de
+Medellín: los municipios del Valle de Aburrá (Envigado, Bello, Itagüí,
+Sabaneta, etc.), el Oriente (Rionegro, La Ceja, El Retiro) y los
+corregimientos de Medellín (San Cristóbal, Santa Elena, San Antonio de
+Prado…). Pendiente: si Don Matías ($700.000 del 21-nov) pasa a $750.000.
 
 ## IVA
 
