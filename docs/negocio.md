@@ -31,8 +31,8 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
     occidente: Santa Fe de Antioquia, Sopetrán, San Jerónimo; y Guarne.
   - **Sin página ni publicidad, pero se atiende si escriben:** Rionegro,
     La Ceja, El Retiro, Marinilla, Santa Rosa de Osos.
-  - Precio de instalación fuera de Medellín y el Valle de Aburrá: Don Matías
-    corrediza $700.000; los demás, preguntar a Arlen.
+  - Precio de instalación: ver la tabla de "Instalación" (fuera del casco
+    urbano de Medellín se cobra la columna de zona rural).
 - **Obras fuera de la zona**
   (ej. cortinas en Venecia o La Ceja): caso por caso, Arlen hace la visita y
   la obra la hacen dos contratistas suyos; no se anuncian. Pendiente: acuerdo
