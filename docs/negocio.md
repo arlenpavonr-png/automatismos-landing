@@ -120,10 +120,11 @@ nuevas; las ya enviadas conservan su precio.
 | Seccional, barrera, techo corredizo | Preguntar a Arlen (pendiente desde 25-dic) | Preguntar a Arlen |
 | Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen | |
 
-Pendiente de definir con Arlen: qué cuenta como "zona rural" (veredas y
-parcelaciones; municipios del Valle de Aburrá; municipios cercanos como
-Guarne o El Peñol) y si la corrediza en Don Matías ($700.000 del 21-nov)
-pasa a $750.000.
+**Zona rural** (Arlen, 25-dic-2026): todo municipio fuera de Medellín, incluidos
+los del Valle de Aburrá (Envigado, Bello, Itagüí, etc.) y el Oriente
+(Rionegro, La Ceja, El Retiro). Pendiente: si los corregimientos de Medellín
+(San Cristóbal, Santa Elena…) van como Medellín o como rural, y si Don Matías
+($700.000 del 21-nov) pasa a $750.000.
 
 ## IVA
 
