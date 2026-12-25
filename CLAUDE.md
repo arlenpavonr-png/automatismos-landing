@@ -171,10 +171,13 @@ Todo cambio a la página debe servir a una de las dos.
 Nunca mencionar el IVA (ni "sin IVA", ni "+ IVA", ni "IVA incluido") en página,
 anuncios, guiones ni catálogo: es interno (Arlen, 1-dic-2026).
 
-Instalación en Medellín (aparte del equipo): corrediza $500.000; levadiza o
-seccional $400.000; batiente, barrera y techo $650.000; vidrio $750.000; el
-resto, preguntar.
-Lleva IVA solo si el cliente pide factura. Detalle en `docs/negocio.md`.
+Instalación (aparte del equipo; precios de Arlen, 25-dic-2026), Medellín casco
+urbano / zona rural: corrediza $650.000 / $750.000; batiente $750.000 / $850.000;
+levadiza $550.000 / $650.000; seccional $750.000 / $850.000; barrera
+$750.000 / $850.000; techo corredizo $650.000 / $750.000; puerta de vidrio
+(cabezal) $950.000 / $1.050.000; otros tipos, preguntar. Zona rural = todo lo que
+no es el casco urbano de Medellín. Lleva IVA solo si el cliente pide factura.
+Detalle en `docs/negocio.md`.
 
 ## Preguntas abiertas (preguntar a Arlen y luego pasar la respuesta a su sitio)
 

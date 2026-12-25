@@ -31,8 +31,9 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
     occidente: Santa Fe de Antioquia, Sopetrán, San Jerónimo; y Guarne.
   - **Sin página ni publicidad, pero se atiende si escriben:** Rionegro,
     La Ceja, El Retiro, Marinilla, Santa Rosa de Osos.
-  - Precio de instalación fuera de Medellín y el Valle de Aburrá: Don Matías
-    corrediza $700.000; los demás, preguntar a Arlen.
+  - Precio de instalación: ver la tabla "Instalación" más abajo (Medellín casco
+    urbano y zona rural; desde el 25-dic-2026 todo lo que no es el casco urbano
+    de Medellín es zona rural).
 - **Obras fuera de la zona**
   (ej. cortinas en Venecia o La Ceja): caso por caso, Arlen hace la visita y
   la obra la hacen dos contratistas suyos; no se anuncian. Pendiente: acuerdo
@@ -105,21 +106,30 @@ lámpara no vienen: se cobran aparte.
   (Arlen, 22-nov-2026). Escribirlo siempre en la cotización o cuenta de cobro,
   porque la regla general de equipos es 2 años. Funciona solo con Wi-Fi 2,4 GHz.
 
-## Instalación (Medellín, Valle de Aburrá y municipios cercanos)
+## Instalación (precios de Arlen, 25-dic-2026)
 
-Precio por tipo de puerta (decisión de Arlen, 2-nov-2026). Va siempre en una
-línea aparte del equipo.
+Precios NUEVOS aprobados por Arlen el 25-dic-2026. Rigen para cotizaciones nuevas;
+las ya enviadas conservan su precio. Van siempre en una línea aparte del equipo.
+Reemplazan los de Arlen del 2-nov y 21-nov-2026 (corrediza $500.000, levadiza o
+seccional $400.000, batiente/barrera/techo $650.000, vidrio $750.000, Don Matías
+corrediza $700.000).
 
-| Tipo de puerta | Instalación |
-|---|---|
-| Corrediza | $500.000 |
-| Levadiza / seccional de garaje | $400.000 |
-| Batiente | $650.000 |
-| Barrera vehicular | $650.000 |
-| Techo corredizo | $650.000 |
-| Puerta de vidrio (cabezal) | $750.000 (Arlen, 21-nov-2026) |
-| Corrediza en Don Matías | $700.000 (Arlen, 21-nov-2026) |
-| Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen |
+| Tipo de puerta | Medellín (casco urbano) | Zona rural |
+|---|---|---|
+| Corrediza | $650.000 | $750.000 |
+| Batiente | $750.000 | $850.000 |
+| Levadiza | $550.000 | $650.000 |
+| Seccional | $750.000 | $850.000 |
+| Barrera | $750.000 | $850.000 |
+| Techo corredizo | $650.000 | $750.000 |
+| Puerta de vidrio (cabezal) | $950.000 | $1.050.000 |
+| Cortina enrollable, peatonal u otro tipo de puerta | Preguntar a Arlen | Preguntar a Arlen |
+
+**Zona rural = todo lo que no sea el casco urbano de Medellín:** los municipios del
+Valle de Aburrá (Envigado, Bello, Itagüí, Sabaneta, Girardota...), el Oriente
+(Rionegro, La Ceja, El Retiro), Don Matías y los demás municipios, y los
+corregimientos de Medellín (San Cristóbal, Santa Elena, San Antonio de Prado).
+La instalación lleva IVA solo si el cliente pide factura.
 
 ## IVA
 
