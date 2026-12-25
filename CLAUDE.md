@@ -175,7 +175,8 @@ Instalación (aparte del equipo; Arlen, 25-dic-2026): corrediza $650.000 en
 Medellín y $750.000 en zona rural; batiente $750.000 y $850.000; levadiza
 $550.000 y seccional y barrera $750.000 en Medellín; techo $650.000; vidrio
 (cabezal) $950.000. Zona rural = Valle de Aburrá, otros municipios y
-corregimientos. El resto, preguntar. Tabla y pendientes en `docs/negocio.md`.
+corregimientos: $100.000 más que Medellín en todos los tipos. El resto,
+preguntar. Tabla y pendientes en `docs/negocio.md`.
 Lleva IVA solo si el cliente pide factura. Detalle en `docs/negocio.md`.
 
 ## Preguntas abiertas (preguntar a Arlen y luego pasar la respuesta a su sitio)

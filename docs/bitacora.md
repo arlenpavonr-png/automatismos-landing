@@ -240,3 +240,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
   Fuente (Arlen): consultó con colegas del área, que cobran más; no se basó en un cálculo de costos. Sigue pendiente revisar en enero el costo real por instalación con el salario mínimo 2027, para confirmar que estos precios dejan margen.
 - **25-dic-2026 · Zona rural** = municipios fuera de Medellín, incluidos Rionegro, La Ceja y El Retiro (Arlen).
 - **25-dic-2026 · Más precios de instalación** (Arlen): seccional y barrera $750.000, techo $650.000 (Medellín). Valle de Aburrá y corregimientos de Medellín cuentan como zona rural.
+- **25-dic-2026 · Zona rural = Medellín + $100.000** en todos los tipos de puerta; Don Matías pasa a $750.000 (sí de Arlen). Tabla completa en docs/negocio.md.
