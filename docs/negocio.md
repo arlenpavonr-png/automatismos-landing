@@ -107,19 +107,23 @@ lámpara no vienen: se cobran aparte.
 
 ## Instalación (Medellín, Valle de Aburrá y municipios cercanos)
 
-Precio por tipo de puerta (decisión de Arlen, 2-nov-2026). Va siempre en una
-línea aparte del equipo.
+Precio por tipo de puerta (decisión de Arlen, 25-dic-2026; reemplaza la del
+2-nov). Va siempre en una línea aparte del equipo. Rige para cotizaciones
+nuevas; las ya enviadas conservan su precio.
 
-| Tipo de puerta | Instalación |
-|---|---|
-| Corrediza | $500.000 |
-| Levadiza / seccional de garaje | $400.000 |
-| Batiente | $650.000 |
-| Barrera vehicular | $650.000 |
-| Techo corredizo | $650.000 |
-| Puerta de vidrio (cabezal) | $750.000 (Arlen, 21-nov-2026) |
-| Corrediza en Don Matías | $700.000 (Arlen, 21-nov-2026) |
-| Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen |
+| Tipo de puerta | Medellín | Zona rural |
+|---|---|---|
+| Corrediza | $650.000 | $750.000 |
+| Batiente | $750.000 | $850.000 |
+| Levadiza | $550.000 | Preguntar a Arlen |
+| Puerta de vidrio (cabezal) | $950.000 | Preguntar a Arlen |
+| Seccional, barrera, techo corredizo | Preguntar a Arlen (pendiente desde 25-dic) | Preguntar a Arlen |
+| Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen | |
+
+Pendiente de definir con Arlen: qué cuenta como "zona rural" (veredas y
+parcelaciones; municipios del Valle de Aburrá; municipios cercanos como
+Guarne o El Peñol) y si la corrediza en Don Matías ($700.000 del 21-nov)
+pasa a $750.000.
 
 ## IVA
 
