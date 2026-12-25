@@ -241,3 +241,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **25-dic-2026 · Zona rural** = municipios fuera de Medellín, incluidos Rionegro, La Ceja y El Retiro (Arlen).
 - **25-dic-2026 · Más precios de instalación** (Arlen): seccional y barrera $750.000, techo $650.000 (Medellín). Valle de Aburrá y corregimientos de Medellín cuentan como zona rural.
 - **25-dic-2026 · Zona rural = Medellín + $100.000** en todos los tipos de puerta; Don Matías pasa a $750.000 (sí de Arlen). Tabla completa en docs/negocio.md.
+- **25-dic-2026 · Conectores de Gemini (PC):** se deja Perfil de Negocio (reseñas; Gemini solo redacta, Arlen aprueba y publica), YouTube, Búsqueda, Notebook y Verify AI. Arlen quitó Google Workspace (Gmail/Drive), Contactos, Google Ads y GitHub: no se le dan datos privados ni control de Ads o código. No volver a conectarlos sin decisión del gerente.
