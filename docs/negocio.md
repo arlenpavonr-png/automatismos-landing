@@ -31,8 +31,8 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
     occidente: Santa Fe de Antioquia, Sopetrán, San Jerónimo; y Guarne.
   - **Sin página ni publicidad, pero se atiende si escriben:** Rionegro,
     La Ceja, El Retiro, Marinilla, Santa Rosa de Osos.
-  - Precio de instalación fuera de Medellín y el Valle de Aburrá: Don Matías
-    corrediza $700.000; los demás, preguntar a Arlen.
+  - Precio de instalación: ver la tabla de "Instalación" (fuera del casco
+    urbano de Medellín se cobra la columna de zona rural).
 - **Obras fuera de la zona**
   (ej. cortinas en Venecia o La Ceja): caso por caso, Arlen hace la visita y
   la obra la hacen dos contratistas suyos; no se anuncian. Pendiente: acuerdo
@@ -107,19 +107,26 @@ lámpara no vienen: se cobran aparte.
 
 ## Instalación (Medellín, Valle de Aburrá y municipios cercanos)
 
-Precio por tipo de puerta (decisión de Arlen, 2-nov-2026). Va siempre en una
-línea aparte del equipo.
+Precio por tipo de puerta (decisión de Arlen, 25-dic-2026; reemplaza la del
+2-nov). Va siempre en una línea aparte del equipo. Rige para cotizaciones
+nuevas; las ya enviadas conservan su precio.
 
-| Tipo de puerta | Instalación |
-|---|---|
-| Corrediza | $500.000 |
-| Levadiza / seccional de garaje | $400.000 |
-| Batiente | $650.000 |
-| Barrera vehicular | $650.000 |
-| Techo corredizo | $650.000 |
-| Puerta de vidrio (cabezal) | $750.000 (Arlen, 21-nov-2026) |
-| Corrediza en Don Matías | $700.000 (Arlen, 21-nov-2026) |
-| Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen |
+| Tipo de puerta | Medellín | Zona rural |
+|---|---|---|
+| Corrediza | $650.000 | $750.000 |
+| Batiente | $750.000 | $850.000 |
+| Levadiza | $550.000 | $650.000 |
+| Puerta de vidrio (cabezal) | $950.000 | $1.050.000 |
+| Seccional | $750.000 | $850.000 |
+| Barrera vehicular | $750.000 | $850.000 |
+| Techo corredizo | $650.000 | $750.000 |
+| Cortina enrollable, peatonal, fuera de la zona | Preguntar a Arlen | |
+
+**Zona rural** (Arlen, 25-dic-2026): todo lo que no sea el casco urbano de
+Medellín: los municipios del Valle de Aburrá (Envigado, Bello, Itagüí,
+Sabaneta, etc.), el Oriente (Rionegro, La Ceja, El Retiro) y los
+corregimientos de Medellín (San Cristóbal, Santa Elena, San Antonio de
+Prado…). Don Matías queda como rural ($750.000 corrediza).
 
 ## IVA
 
