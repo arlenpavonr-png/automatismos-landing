@@ -36,3 +36,14 @@ mensualidades, nunca "de por vida", sin el WhatsApp de la app.
 2. Reseñas de Google de clientes reales.
 3. Obras reales en redes.
 4. Contenido animado para variar.
+
+## Antigravity: qué se le asigna (27-dic-2026)
+Sí: reels animados y reels de obras reales (en lugar del agente
+editor-reels, para ahorrar plan); tutoriales de ARPA Suite con datos de
+ejemplo; carruseles, plantillas y piezas gráficas; mirar páginas y anuncios
+públicos de la competencia; revisar la página (velocidad, celular, enlaces)
+y entregar informe, sin cambiarla.
+No: conectar Gmail, Drive, Sheets ni GitHub; Google Ads, Meta, WhatsApp ni
+bancos; escribir a clientes; tocar la página o los archivos protegidos de
+ARPA Suite. Desde el celular Arlen puede seguir y aprobar comandos de
+planes que el GERENTE ya aprobó.
