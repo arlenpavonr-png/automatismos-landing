@@ -28,6 +28,11 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   día. Lo que no necesita código, Drive, agenda ni decisión va a Gemini
   (investigar, redactar, comparar precios, ideas). Respuestas cortas; no
   leer el Cuaderno completo si basta un pedazo; pocas pruebas y capturas.
+- **Delegar al máximo** (Arlen, 27-dic-2026): Gemini redacta e investiga;
+  Antigravity (PC) hace videos, piezas y también **código de bajo riesgo**:
+  borradores en una carpeta o rama de trabajo, nunca producción, claves,
+  datos de clientes ni archivos protegidos. Claude revisa el resultado y lo
+  publica por el camino normal (visto bueno, PR). Detalle en `docs/mercadeo.md`.
 - **ESTADO VIVO** (Arlen, 13-dic-2026): documento de Drive "⭐ ESTADO VIVO –
   frentes abiertos" (id `181VE6Ug6zndXsrMvUfGQljiaILD0X5q_rTrGzjdvDTU`), una
   línea por frente con fecha. Se lee al empezar y después de cada resumen

@@ -47,3 +47,13 @@ No: conectar Gmail, Drive, Sheets ni GitHub; Google Ads, Meta, WhatsApp ni
 bancos; escribir a clientes; tocar la página o los archivos protegidos de
 ARPA Suite. Desde el celular Arlen puede seguir y aprobar comandos de
 planes que el GERENTE ya aprobó.
+
+## Antigravity y código (Arlen, 27-dic-2026)
+Se le puede pasar código cuando el riesgo es bajo: borradores de mejoras a
+la página en una copia o rama de trabajo, scripts de reels, informes
+técnicos, prototipos de funciones nuevas de ARPA Suite fuera de los
+archivos protegidos. Nunca: publicar, hacer merge, tocar claves, el
+servidor de licencias, cotización, captura de pruebas, service-worker ni
+`index.html` en la rama principal. El GERENTE (o Gerente ARPA Suite, en la
+app) revisa el cambio antes de que llegue a producción, con el visto bueno
+de Arlen. Revisar cuesta mucho menos plan que escribir.
