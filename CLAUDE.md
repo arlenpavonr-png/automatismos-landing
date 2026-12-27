@@ -74,6 +74,7 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
 - `docs/gerencia.md` → mercado, tablero de ventas, Google Ads, medición de
   los lunes, canales descartados y por qué.
 - `docs/piloto-cerrajerias.md` → piloto de cerrajerías.
+- `docs/mercadeo.md` → sistema de mercadeo: quién hace qué (Gemini, Antigravity) y ritmo semanal.
 - `docs/bitacora.md` → historial de cambios y decisiones.
 - `.claude/agents/` (ads, redes, ventas, editor-reels, arpasuite-ventas,
   arpasuite-analista),
