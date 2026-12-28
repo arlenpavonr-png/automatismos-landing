@@ -158,3 +158,10 @@ la bitácora privada de Drive.
 - `Formato-Arlenpav` → ARPA Suite en producción; Arlen la usa aquí para
   cotizaciones e informes de obra. Es su otro proyecto de ingresos.
 - `ARPASuite-LAB` → copia de pruebas de ARPA Suite. `Arpa-Suite` → privado.
+
+## Horario de atención (Arlen, 27-dic-2026)
+- **Ventas: todos los días, también domingos.** El domingo es cuando mucha
+  gente escribe y quiere comprar; Arlen responde desde el celular. Los
+  avisos de ventas no se pausan los fines de semana.
+- **Garantías y soporte técnico: no se atienden desde el viernes a las
+  5 p. m.** Se retoman el lunes (por confirmar con Arlen la hora exacta).
