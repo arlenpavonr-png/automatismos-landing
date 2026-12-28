@@ -164,4 +164,5 @@ la bitácora privada de Drive.
   gente escribe y quiere comprar; Arlen responde desde el celular. Los
   avisos de ventas no se pausan los fines de semana.
 - **Garantías y soporte técnico: no se atienden desde el viernes a las
-  5 p. m.** Se retoman el lunes (por confirmar con Arlen la hora exacta).
+  5 p. m.** Se retoman el lunes desde las 8 a. m. Mensaje en fin de semana:
+  "Su caso queda registrado y lo atendemos el lunes desde las 8 a. m."
