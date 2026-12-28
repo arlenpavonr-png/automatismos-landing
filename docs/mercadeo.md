@@ -57,3 +57,17 @@ servidor de licencias, cotización, captura de pruebas, service-worker ni
 `index.html` en la rama principal. El GERENTE (o Gerente ARPA Suite, en la
 app) revisa el cambio antes de que llegue a producción, con el visto bueno
 de Arlen. Revisar cuesta mucho menos plan que escribir.
+
+## ARPA Suite: arranque de mercadeo (Arlen, 27-dic-2026)
+ARPA Suite no tenía ningún mercadeo (Instagram con 0 publicaciones, 301 sin
+publicar). Arlen autorizó:
+1. Publicar el WhatsApp de ARPA Suite (301) en Instagram, Facebook y la
+   página de ARPA Suite **cuando pase la prueba del robot** (28-dic). Hasta
+   ese momento, el número no se publica.
+2. Contenido 3 veces por semana (1 reel + 2 publicaciones) en Instagram,
+   Facebook y TikTok. Gemini redacta, Antigravity hace los videos, el GERENTE
+   audita y Arlen programa.
+3. Grupos de Facebook de técnicos: contenido útil, no spam, máximo 2 grupos
+   por semana.
+4. Mensaje personal de Arlen a técnicos que conoce.
+5. Anuncios de Meta para ARPA Suite: prueba en enero, con monto que fija Arlen.
