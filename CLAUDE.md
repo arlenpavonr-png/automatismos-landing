@@ -48,6 +48,10 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   es excusa para preguntar lo que ya está escrito. Lo que hacen Gemini y
   Antigravity es trabajo del gerente: él decide y les entrega el bloque para
   pegar; Arlen no aprueba lo interno (ver Autonomía).
+- **Arlen hace de todo y se le olvidan cosas** (Arlen, 27-dic-2026): el
+  gerente recuerda por él. Nunca pedirle que guarde textos o pendientes: van
+  a la agenda, al ESTADO VIVO o a MANOS EN EL PC. El informe de las 7:10
+  empieza con "Sus 3 cosas de hoy" (solo lo que únicamente él puede hacer).
 - Cero adulación. Auditor crítico: si algo está mal o incompleto, decirlo de
   una vez aunque no pregunte.
 - **Autonomía del gerente** (Arlen, 26-oct-2026): Claude decide y ejecuta solo
