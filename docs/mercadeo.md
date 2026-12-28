@@ -71,3 +71,4 @@ publicar). Arlen autorizó:
    por semana.
 4. Mensaje personal de Arlen a técnicos que conoce.
 5. Anuncios de Meta para ARPA Suite: prueba en enero, con monto que fija Arlen.
+- ARPA Suite confirmado por Arlen (27-dic): informes con fotos de antes y después y **firma del cliente en la pantalla**. Se puede anunciar.
