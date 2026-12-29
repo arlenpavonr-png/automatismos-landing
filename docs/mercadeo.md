@@ -72,3 +72,10 @@ publicar). Arlen autorizó:
 4. Mensaje personal de Arlen a técnicos que conoce.
 5. Anuncios de Meta para ARPA Suite: prueba en enero, con monto que fija Arlen.
 - ARPA Suite confirmado por Arlen (27-dic): informes con fotos de antes y después y **firma del cliente en la pantalla**. Se puede anunciar.
+
+## Regla fija de privacidad en videos públicos (Arlen, 28-dic-2026)
+
+Todo video público de Automatismos ARPA (YouTube, Facebook, Instagram) donde se
+vean placas, caras, letreros, números de casa o direcciones pasa a "No
+listado" (o archivado) sin preguntarle a Arlen; el gerente le avisa después.
+Nunca se borra. Si sirve, se sube una copia corregida.
