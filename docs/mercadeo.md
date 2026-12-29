@@ -79,3 +79,9 @@ Todo video público de Automatismos ARPA (YouTube, Facebook, Instagram) donde se
 vean placas, caras, letreros, números de casa o direcciones pasa a "No
 listado" (o archivado) sin preguntarle a Arlen; el gerente le avisa después.
 Nunca se borra. Si sirve, se sube una copia corregida.
+
+## Marcas en la publicidad (Arlen, 29-dic-2026)
+
+Es cierto que BFT va para unidades y empresas de mucho uso, y Accessmatic/NAS
+para casas, pero **no se dice en la publicidad** (ni "alto tráfico" vs.
+"residencial"). Se usa solo para asesorar al cliente por WhatsApp.
