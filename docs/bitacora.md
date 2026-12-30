@@ -254,3 +254,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **28-dic-2026 · Robot 301:** clave de Claude renovada por Arlen y probada (3 pruebas OK con la clave vieja deshabilitada). La clave nueva vence el 27-ene-2027: recordatorio el 20-ene para renovarla con el vencimiento más largo.
 - **28-dic-2026 · Redes:** regla fija aprobada por Arlen: video público con placas, caras, letreros o direcciones → "No listado" sin preguntar, aviso después (detalle en docs/mercadeo.md). Video "BFT 2000 en Logística" pasa a No listado.
 - **29-dic-2026 · Mercadeo:** Arlen: no mencionar en publicidad la división BFT (unidades/empresas) vs. Accessmatic/NAS (casas); solo para asesorar. Gemini: el Oriente sí se nombra (guardar en su memoria fija).
+- **30-dic-2026 · Instalación:** regla nueva: revisar que el pulsador del cliente no sea interruptor antes de conectarlo (caso Xiomara, tarjeta dañada; módulo wi-fi descontado, se cobra al cambiar la tarjeta).

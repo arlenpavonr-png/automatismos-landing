@@ -166,3 +166,10 @@ la bitácora privada de Drive.
 - **Garantías y soporte técnico: no se atienden desde el viernes a las
   5 p. m.** Se retoman el lunes desde las 8 a. m. Mensaje en fin de semana:
   "Su caso queda registrado y lo atendemos el lunes desde las 8 a. m."
+
+## Revisión antes de conectar accesorios del cliente (Arlen, 30-dic-2026)
+
+Antes de conectar a la tarjeta un pulsador, switch o timbre que ya tenga el
+cliente, revisar que sea **pulsador** (abre y suelta) y no **interruptor** (se
+queda pegado): una señal de START pegada puede dañar la tarjeta. Caso: Xiomara,
+29-dic, tarjeta Bulldozer 850 dejó de responder al START.
