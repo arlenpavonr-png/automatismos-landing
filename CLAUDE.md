@@ -20,7 +20,10 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
 - **Hora de Colombia (UTC-5), siempre** (Arlen, 3-dic-2026): el reloj de
   Claude está en UTC, 5 horas adelante. Antes de decir "hoy", "mañana" o el
   día de la semana, restar 5 horas. Los créditos de Claude se reinician los
-  jueves a las 10 p. m. hora de Colombia.
+  jueves a las 10 p. m. hora de Colombia. **Nunca sacar la hora del
+  nombre de una foto o archivo** (puede venir en otra zona): si hace falta la
+  hora, usar la del mensaje restando 5 horas al reloj UTC, o preguntar
+  (error repetido; Arlen, 31-dic-2026).
 - **Todo lo que Arlen deba copiar va en un solo bloque de código** (con
   botón de copiar), nunca en texto suelto para seleccionar a mano (Arlen,
   4-dic-2026).

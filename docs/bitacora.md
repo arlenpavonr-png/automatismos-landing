@@ -256,3 +256,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **29-dic-2026 · Mercadeo:** Arlen: no mencionar en publicidad la división BFT (unidades/empresas) vs. Accessmatic/NAS (casas); solo para asesorar. Gemini: el Oriente sí se nombra (guardar en su memoria fija).
 - **30-dic-2026 · Instalación:** regla nueva: revisar que el pulsador del cliente no sea interruptor antes de conectarlo (caso Xiomara, tarjeta dañada; módulo wi-fi descontado, se cobra al cambiar la tarjeta).
 - **31-dic-2026 · Organización:** desde el 4-ene, sistema del Cuaderno: los chats se comunican por el Cuaderno común, Arlen solo escribe "revise" / "lea las órdenes del gerente". Mensajes directos entre chats: no disponibles hoy (los chats 2 y 3 no son sesiones alcanzables); probar con un proyecto más adelante.
+- **31-dic-2026 · Hora:** regla reforzada: nunca deducir la hora del nombre de una foto o archivo (dije 11:22 p. m. y eran las 6:24 p. m.).
