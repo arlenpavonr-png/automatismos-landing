@@ -259,3 +259,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **31-dic-2026 · Hora:** regla reforzada: nunca deducir la hora del nombre de una foto o archivo (dije 11:22 p. m. y eran las 6:24 p. m.).
 - **1-ene-2027 · Herramientas:** ChatGPT en prueba gratis hasta el 31-ene (segunda opinión, imágenes, borradores); no se paga; recordatorio de cancelar el 28-ene. Plan maestro ARPA 2027 revisado y guardado en Drive (se adopta el filtro de 5 preguntas y el objetivo de libertad; se descarta ChatGPT como coordinador y el robot para clientes de Automatismos).
 - **1-ene-2027 · Mercadeo:** eslogan aprobado "Arlen lo atiende." (Arlen responde como dueño; no promete ir en persona). Detalle de la estrategia en Drive.
+- **1-ene-2027 · Antigravity:** nuevo `docs/contexto-antigravity.md` para que conozca los dos negocios (solo entorno y reglas; no decide).

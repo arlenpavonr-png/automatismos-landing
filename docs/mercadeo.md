@@ -100,3 +100,8 @@ márgenes, proveedor ni ventas (misma regla que Gemini).
 promete que vaya en persona a cada instalación (puede delegar). No escribir
 "Arlen va a cada instalación" ni parecidos. Usarlo en página o anuncios sigue
 el camino normal (propuesta → visto bueno → PR).
+
+## Contexto para Antigravity (1-ene-2027)
+`docs/contexto-antigravity.md`: los dos negocios, sus reglas y sus límites,
+sin datos privados. MANOS EN EL PC lo copia en `insumos` y Antigravity lo lee
+al empezar cada tarea. Si cambia una regla, se actualiza ese archivo.
