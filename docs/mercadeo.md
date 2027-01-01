@@ -85,3 +85,11 @@ Nunca se borra. Si sirve, se sube una copia corregida.
 Es cierto que BFT va para unidades y empresas de mucho uso, y Accessmatic/NAS
 para casas, pero **no se dice en la publicidad** (ni "alto tráfico" vs.
 "residencial"). Se usa solo para asesorar al cliente por WhatsApp.
+
+## ChatGPT, solo enero de 2027 (Arlen, 1-ene-2027)
+
+Prueba gratis hasta el 31-ene; Arlen no la va a pagar (recordatorio de
+cancelación el 28-ene). Uso: segunda opinión, imágenes sencillas para redes y
+borradores de textos. No decide ni reemplaza al GERENTE GENERAL: todo lo que
+produzca pasa por él antes de publicarse. Sin datos de clientes, costos,
+márgenes, proveedor ni ventas (misma regla que Gemini).
