@@ -93,3 +93,10 @@ cancelación el 28-ene). Uso: segunda opinión, imágenes sencillas para redes y
 borradores de textos. No decide ni reemplaza al GERENTE GENERAL: todo lo que
 produzca pasa por él antes de publicarse. Sin datos de clientes, costos,
 márgenes, proveedor ni ventas (misma regla que Gemini).
+
+## Eslogan (Arlen, 1-ene-2027)
+
+**"Arlen lo atiende."** Arlen es el dueño y responde por cada trabajo; no
+promete que vaya en persona a cada instalación (puede delegar). No escribir
+"Arlen va a cada instalación" ni parecidos. Usarlo en página o anuncios sigue
+el camino normal (propuesta → visto bueno → PR).
