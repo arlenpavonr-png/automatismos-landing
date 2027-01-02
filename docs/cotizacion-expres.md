@@ -47,14 +47,14 @@ INSTALACIÓN: $[según tabla de CLAUDE.md]
 SUGERIDO: fotoceldas / controles extra (no se agregan solos)
 
 MENSAJE PARA EL CLIENTE (en su voz, de usted):
-[texto corto listo para pegar]
+[texto corto listo para pegar; si lleva precio, termina con: "Puede pagar con tarjeta de crédito, a cuotas."]
 
 PARA ARPA SUITE:
 [líneas en el formato de la skill de cotización]
 ```
 
 Reglas: Accessmatic primero si es compatible; PPA solo si Arlen lo pide; no
-repuestos; sin IVA en el mensaje; precios solo de CLAUDE.md o de Arlen.
+repuestos; en OBSERVACIONES de ARPA Suite va "Puede pagar con tarjeta de crédito, a cuotas."; sin IVA en el mensaje; precios solo de CLAUDE.md o de Arlen.
 
 ## Tablero (columnas al final)
 

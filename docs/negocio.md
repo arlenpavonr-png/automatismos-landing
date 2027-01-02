@@ -152,6 +152,10 @@ la bitácora privada de Drive.
 - "Llévelo a crédito (sujeto a aprobación)" se publica solo cuando Addi o
   Crédito Somos de EPM estén funcionando. Nunca se nombra a Addi en página,
   anuncios ni redes.
+- **Desde el 5-ene-2027 (sí de Arlen, 2-ene):** toda cotización y todo mensaje
+  con que se envía una cotización lleva la frase "Puede pagar con tarjeta de
+  crédito, a cuotas." La página no cambia durante la prueba de Cotización
+  exprés. Cobro con link de Wompi de un solo uso y valor exacto.
 - No se cobra recargo por pagar con tarjeta sin el visto bueno del contador.
 - Condiciones y tarifas: en el Cuaderno común y en Drive, no aquí.
 
