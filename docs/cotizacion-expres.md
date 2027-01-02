@@ -68,3 +68,22 @@ repuestos; sin IVA en el mensaje; precios solo de CLAUDE.md o de Arlen.
 Días 7 (12-ene), 14 (19-ene) y 30 (4-feb): horas promedio del primer mensaje
 a la enviada, cuántas pasaron de 24 h y en qué estado se quedaron, y cierres.
 La página no se cambia durante la prueba, para saber qué produjo la mejora.
+
+## Reglas que salieron de la prueba con 10 escenarios (2-ene-2027)
+
+- **Solo equipo (envío):** igual se piden foto y medidas antes de vender,
+  aunque el cliente ya sepa el modelo (por el retracto de 5 días). Envío por
+  Coordinadora, lo paga el cliente; 100 % por transferencia antes de
+  despachar. Garantía: 2 años en el equipo; la mano de obra la responde quien
+  instala.
+- **Visita técnica:** solo en Medellín ($80.000, se descuenta si toma la
+  instalación). Fuera de Medellín se cotiza con fotos y medidas; no prometer
+  visita.
+- **Descuentos y fechas de instalación:** nunca en el borrador; los decide
+  Arlen.
+- **PPA:** el borrador lo marca "decide Arlen" y ofrece la opción Accessmatic
+  compatible.
+- **Puertas muy pesadas o uso intensivo** (más de lo que aguantan los kits
+  publicados): no se propone motor; pasa a "Revisión técnica" con Arlen.
+- **Repuestos y motores instalados por otros:** no se venden ni se reparan;
+  se ofrece el cambio por equipo completo.
