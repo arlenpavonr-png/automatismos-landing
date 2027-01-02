@@ -261,3 +261,4 @@ va al final. Las reglas vigentes están en `CLAUDE.md`; esto es solo historia.
 - **1-ene-2027 · Mercadeo:** eslogan aprobado "Arlen lo atiende." (Arlen responde como dueño; no promete ir en persona). Detalle de la estrategia en Drive.
 - **1-ene-2027 · Antigravity:** nuevo `docs/contexto-antigravity.md` para que conozca los dos negocios (solo entorno y reglas; no decide).
 - 2-ene-2027: Arlen confirmó reglas comerciales (a raíz de la propuesta de ChatGPT "Asistente comercial invisible"): Accessmatic prioritaria, PPA solo si él lo pide, no vender repuestos, enfoque residencial sin descartar comercial e industrial. Anotadas en docs/negocio.md. Aprobada la prueba "Cotización exprés" (30 días desde el 5-ene).
+- 2-ene-2027: ChatGPT aceptó el MVP y aportó: estados en el Tablero, no elegir motor sin datos, revisiones día 7/14/30. Flujo y formato del borrador en docs/cotizacion-expres.md.

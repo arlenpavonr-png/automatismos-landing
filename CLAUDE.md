@@ -92,6 +92,7 @@ en el archivo de `docs/` que corresponda y se anota en `docs/bitacora.md`.
   los lunes, canales descartados y por qué.
 - `docs/piloto-cerrajerias.md` → piloto de cerrajerías.
 - `docs/mercadeo.md` → sistema de mercadeo: quién hace qué (Gemini, Antigravity) y ritmo semanal.
+- `docs/cotizacion-expres.md` → prueba Cotización exprés (5-ene a 4-feb-2027): flujo, datos mínimos, formato del borrador.
 - `docs/bitacora.md` → historial de cambios y decisiones.
 - `.claude/agents/` (ads, redes, ventas, editor-reels, arpasuite-ventas,
   arpasuite-analista),
