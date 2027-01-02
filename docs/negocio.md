@@ -11,6 +11,10 @@ márgenes, ventas ni nombres de proveedores (eso va en Drive).
   cortinas enrollables, puertas seccionales/levadizas de garaje, barreras
   vehiculares, techos corredizos, puertas de vidrio automáticas y operadores
   para puerta peatonal.
+- **Reglas comerciales (Arlen, 2-ene-2027):** Accessmatic es la marca
+  prioritaria. PPA solo si Arlen lo pide. No se venden repuestos. Enfoque
+  principal: residencial, cliente final; lo comercial y lo industrial no se
+  descartan (se atienden si llegan).
 - **Mantenimiento:** no se anuncia a clientes nuevos (anuncios, página,
   redes). Sí se ofrece **mantenimiento preventivo** a los clientes con equipos
   que instaló Arlen (cada 6 meses; $120.000). Meta: 20-30 clientes al año,
